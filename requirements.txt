@@ -1,0 +1,12 @@
+python-dotenv
+langchain_community
+openai
+langchain-openai
+langgraph
+tiktoken
+google-generativeai
+langchain
+PyPDF2
+faiss-cpu
+streamlit
+-e .
